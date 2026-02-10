@@ -16,3 +16,6 @@ Roles:
 * Elma: Worked on the UML Diagram; Set up and cloned repo in terminal
 * Nick: Worked on the UML Diagram; Set up and cloned repo in terminal
 * Natali: Absent
+
+Next Meeting Goals:
+* Discuss progress of individual work on project
