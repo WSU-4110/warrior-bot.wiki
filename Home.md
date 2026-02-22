@@ -19,3 +19,35 @@ Roles:
 
 Next Meeting Goals:
 * Discuss progress of individual work on project
+
+### Tuesday February 17 (02/17/26)
+
+Goals (Before and After Class Presentation):
+* Discuss presentation goals, make sure all members are prepared
+* Double-check project is running correctly for in-class demo
+* Plan next online meeting
+
+Roles:
+* All team members worked on the same components, setting up the repo and project for the in-class demonstration. 
+
+Next Meeting Goals:
+* Get started on Sprint 2
+* Begin discussions on pull requests and potential code reviews.
+
+### Sunday February 22 (02/22/26)
+
+Goals:
+* Discuss current pull requests and arrange code reviews
+* All members explain current progress on individual components
+
+Roles:
+* Akrm: Begin Book Command; review Nick's pull request on Where command
+* Rylan: Beginning the Help and About commands
+* Elma: Continuing Go command; Perform a code review on Rylan's Help command once finished
+* Nick: Continuing pull request fixes and portions of Where command; discuss plans with Natali on collaboration
+* Natali: Continue the Where command; discuss plans with Nick on collaboration
+
+Next Meeting Goals:
+* Discuss progress of individual work on project
+* Have everything ready for Sprint 2 Presentation
+* Begin code reviews and individual testing on different platforms and systems
