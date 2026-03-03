@@ -51,3 +51,52 @@ Next Meeting Goals:
 * Discuss progress of individual work on project
 * Have everything ready for Sprint 2 Presentation
 * Begin code reviews and individual testing on different platforms and systems
+
+### Sunday February 24 (02/24/26)
+
+Goals:
+* All members explain current progress on individual components
+
+Roles:
+* Akrm: Continue Book Command
+* Rylan: Began the title screen
+* Elma: Continuing Go command; Perform a code review on Rylan's Help command once finished
+* Nick: Continuing pull request fixes and portions of Where command; finished a Where command animation when loading
+* Natali: Continue the Where command
+
+Next Meeting Goals:
+* Discuss progress of individual work on project
+* Have everything ready for Sprint 2 Presentation
+
+### Sunday February 28 (02/28/26)
+
+Goals:
+* All members explain current progress on individual components
+* Figure out pull requests and code reviews
+
+Roles:
+* Akrm: Continue Book Command -- backend portion
+* Rylan: Begin coding the title screen
+* Elma: Continuing Go command
+* Nick: Continuing pull request fixes and portions of Where command; discuss plans with Natali on collaboration
+* Natali: Continue the Where command; discuss plans with Nick on collaboration
+
+Next Meeting Goals:
+* Continue individual progress and share with each other
+
+### Tuesday March 3 (03/03/26)
+
+Goals:
+* All members explain current progress on individual components
+* Wrap up final touches to each command
+
+Roles:
+* Akrm: Continue Book Command -- backend portion
+* Rylan: Begin frontend portion of the Book command
+* Elma: Continuing Go command; Perform a review on Rylan's Title Screen pull request
+* Nick: Continuing pull request fixes and portions of Where command
+* Natali: Continue the Where command
+
+Next Meeting Goals:
+* Have all pull requests resolved and merged to master before end of Sprint 2
+* Have everything ready for Sprint 2 Presentation
