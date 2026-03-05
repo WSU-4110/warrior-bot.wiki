@@ -45,7 +45,7 @@ Roles:
 * Rylan: Beginning the Help and About commands
 * Elma: Continuing Go command; Perform a code review on Rylan's Help command once finished
 * Nick: Continuing pull request fixes and portions of Where command; discuss plans with Natali on collaboration
-* Natali: Continue the Where command; discuss plans with Nick on collaboration
+* Natali: Absent
 
 Next Meeting Goals:
 * Discuss progress of individual work on project
@@ -62,7 +62,7 @@ Roles:
 * Rylan: Began the title screen
 * Elma: Continuing Go command; Perform a code review on Rylan's Help command once finished
 * Nick: Continuing pull request fixes and portions of Where command; finished a Where command animation when loading
-* Natali: Continue the Where command
+* Natali: Absent
 
 Next Meeting Goals:
 * Discuss progress of individual work on project
@@ -79,7 +79,7 @@ Roles:
 * Rylan: Begin coding the title screen
 * Elma: Continuing Go command
 * Nick: Continuing pull request fixes and portions of Where command; discuss plans with Natali on collaboration
-* Natali: Continue the Where command; discuss plans with Nick on collaboration
+* Natali: Absent
 
 Next Meeting Goals:
 * Continue individual progress and share with each other
@@ -95,8 +95,28 @@ Roles:
 * Rylan: Begin frontend portion of the Book command
 * Elma: Continuing Go command; Perform a review on Rylan's Title Screen pull request
 * Nick: Continuing pull request fixes and portions of Where command
-* Natali: Continue the Where command
+* Natali: Absent
 
 Next Meeting Goals:
 * Have all pull requests resolved and merged to master before end of Sprint 2
 * Have everything ready for Sprint 2 Presentation
+
+### Thursday March 5 (03/05/26)
+
+Goals:
+* discuss end of sprint 2
+* 
+
+Roles:
+* Akrm: Continue Book Command -- backend portion; reviewed Rylan's PRs; removed Exit screen (?)
+* Rylan: Begin frontend portion of the Book command
+* Elma: Continuing Go command; Perform a review on Rylan's Title Screen pull request
+* Nick: Continuing pull request fixes and portions of Where command
+* Natali: Absent
+
+Next Meeting Goals:
+* Have all pull requests resolved and merged to master before end of Sprint 2
+* pr reviews
+* Have everything ready for Sprint 2 Presentation
+* Figure all remaining requirements to finish for Sprint 3
+* documentation in docs folder (in sprint 3)
