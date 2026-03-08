@@ -66,7 +66,6 @@ Roles:
 
 Next Meeting Goals:
 * Discuss progress of individual work on project
-* Have everything ready for Sprint 2 Presentation
 
 ### 5. Sunday February 28 (02/28/26)
 
@@ -99,7 +98,7 @@ Roles:
 
 Next Meeting Goals:
 * Have all pull requests resolved and merged to master before end of Sprint 2
-* Have everything ready for Sprint 2 Presentation
+* Prep for Sprint 2 Presentation
 
 ### 7. Thursday March 5 (03/05/26)
 
