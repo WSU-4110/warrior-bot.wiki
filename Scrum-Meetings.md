@@ -4,7 +4,7 @@ Welcome to the warrior-bot wiki!
 
 ## Scrum Meetings
 
-### Tuesday February 10 (02/10/26)
+### 1. Tuesday February 10 (02/10/26)
 
 Goals:
 * Talk about Assignment 3: UML and UseCase
@@ -20,7 +20,7 @@ Roles:
 Next Meeting Goals:
 * Discuss progress of individual work on project
 
-### Tuesday February 17 (02/17/26)
+### 2. Tuesday February 17 (02/17/26)
 
 Goals (Before and After Class Presentation):
 * Discuss presentation goals, make sure all members are prepared
@@ -34,89 +34,84 @@ Next Meeting Goals:
 * Get started on Sprint 2
 * Begin discussions on pull requests and potential code reviews.
 
-### Sunday February 22 (02/22/26)
+### 3. Sunday February 22 (02/22/26)
 
 Goals:
 * Discuss current pull requests and arrange code reviews
 * All members explain current progress on individual components
 
 Roles:
-* Akrm: Begin Book Command; review Nick's pull request on Where command
-* Rylan: Beginning the Help and About commands
-* Elma: Continuing Go command; Perform a code review on Rylan's Help command once finished
-* Nick: Continuing pull request fixes and portions of Where command; discuss plans with Natali on collaboration
+* Akrm: Begin Book Command; review Nick's PR on Where command
+* Rylan: Begin title screen
+* Elma: Continue Go command
+* Nick: Continuing pull request fixes and portions of Where command
 * Natali: Absent
 
 Next Meeting Goals:
 * Discuss progress of individual work on project
-* Have everything ready for Sprint 2 Presentation
 * Begin code reviews and individual testing on different platforms and systems
 
-### Sunday February 24 (02/24/26)
+### 4. Sunday February 24 (02/24/26)
 
 Goals:
 * All members explain current progress on individual components
+* Prepare pull requests
 
 Roles:
-* Akrm: Continue Book Command
-* Rylan: Began the title screen
-* Elma: Continuing Go command; Perform a code review on Rylan's Help command once finished
-* Nick: Continuing pull request fixes and portions of Where command; finished a Where command animation when loading
+* Akrm: Continue Book Command; Review Elma's Help command PR
+* Rylan: Continue the title screen
+* Elma: Continue Go command
+* Nick: Continue Where command; finish an animation for Where command queries
 * Natali: Absent
 
 Next Meeting Goals:
 * Discuss progress of individual work on project
 * Have everything ready for Sprint 2 Presentation
 
-### Sunday February 28 (02/28/26)
+### 5. Sunday February 28 (02/28/26)
 
 Goals:
 * All members explain current progress on individual components
 * Figure out pull requests and code reviews
 
 Roles:
-* Akrm: Continue Book Command -- backend portion
-* Rylan: Begin coding the title screen
+* Akrm: Continue Book Command; Begin collaboration with Rylan for the Book command
+* Rylan: Begin Help command--waiting on rest of members to give feedback on their commands
 * Elma: Continuing Go command
-* Nick: Continuing pull request fixes and portions of Where command; discuss plans with Natali on collaboration
+* Nick: Continuing pull request fixes and portions of Where command; Begin a JSON file for Where command information
 * Natali: Absent
 
 Next Meeting Goals:
 * Continue individual progress and share with each other
 
-### Tuesday March 3 (03/03/26)
+### 6. Tuesday March 3 (03/03/26)
 
 Goals:
 * All members explain current progress on individual components
 * Wrap up final touches to each command
 
 Roles:
-* Akrm: Continue Book Command -- backend portion
-* Rylan: Begin frontend portion of the Book command
-* Elma: Continuing Go command; Perform a review on Rylan's Title Screen pull request
-* Nick: Continuing pull request fixes and portions of Where command
+* Akrm: Absent
+* Rylan: Collaborated with Nick on Where command
+* Elma: Collaborated with Nick on Where command
+* Nick: Continue Where command and JSON file
 * Natali: Absent
 
 Next Meeting Goals:
 * Have all pull requests resolved and merged to master before end of Sprint 2
 * Have everything ready for Sprint 2 Presentation
 
-### Thursday March 5 (03/05/26)
+### 7. Thursday March 5 (03/05/26)
 
 Goals:
-* discuss end of sprint 2
-* 
+* Discuss end of sprint 2
+* Review requirements on Github
 
 Roles:
-* Akrm: Continue Book Command -- backend portion; reviewed Rylan's PRs; removed Exit screen (?)
-* Rylan: Begin frontend portion of the Book command
-* Elma: Continuing Go command; Perform a review on Rylan's Title Screen pull request
-* Nick: Continuing pull request fixes and portions of Where command
-* Natali: Absent
+* All members discussed the current state of the project and what is needed to be completed by the end of Sprint 2.
 
 Next Meeting Goals:
 * Have all pull requests resolved and merged to master before end of Sprint 2
-* pr reviews
 * Have everything ready for Sprint 2 Presentation
 * Figure all remaining requirements to finish for Sprint 3
-* documentation in docs folder (in sprint 3)
+* Update Wiki page
