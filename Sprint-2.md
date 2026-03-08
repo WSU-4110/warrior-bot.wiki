@@ -34,5 +34,5 @@
 - NR6: Runs in Command Prompt
   - All members
 
-** Rylan completed the Title screen and Exit screen requirements, but we have collectively decided to remove the Exit screen due to it being impractical--the user realistically may never see the Exit screen when finished with the tool. 
-** All requirements were approved and merged to master branch with their appropriate pull requests.
+* Rylan completed the Title screen and Exit screen requirements, but we have collectively decided to remove the Exit screen due to it being impractical--the user realistically may never see the Exit screen when finished with the tool. 
+* All requirements were approved and merged to master branch with their appropriate pull requests.
