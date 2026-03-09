@@ -51,7 +51,7 @@ Next Meeting Goals:
 * Discuss progress of individual work on project
 * Begin code reviews and individual testing on different platforms and systems
 
-### 4. Sunday February 24 (02/24/26)
+### 4. Tuesday February 24 (02/24/26)
 
 Goals:
 * All members explain current progress on individual components
