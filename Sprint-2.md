@@ -27,6 +27,8 @@
   - Akrm
 - FR12: Book command lists each building to choose to book study rooms
   - Akrm
+FR14: Title Screen proving that the program is running
+  - Rylan
 - FR16: Book command authentication for booking study rooms
   - Akrm
 - NR5: Code written in Python
@@ -35,5 +37,5 @@
   - All members
 
 **NOTE:**
-* Rylan completed the Title screen and Exit screen requirements, but we have collectively decided to remove the Exit screen due to it being impractical--the user realistically may never see the Exit screen when finished with the tool. 
+* Rylan completed the Exit screen requirement, but we have collectively decided to remove the Exit screen due to it being impractical--the user realistically may never see the Exit screen when finished with the tool. 
 * All requirements were approved and merged to master branch with their appropriate pull requests.
