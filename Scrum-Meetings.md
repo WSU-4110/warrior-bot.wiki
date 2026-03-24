@@ -136,7 +136,7 @@ Goals:
 * Discuss Assignments 5 and 6
 
 Roles:
-* All members discuss progress and future improvements before end of Sprint 3.
+* All members discuss progress and future improvements before end of Sprint 3 (virtually).
 
 Next Meeting Goals:
 * Have Nick's current PR reviewed and merged
