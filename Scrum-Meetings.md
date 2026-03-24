@@ -114,3 +114,31 @@ Next Meeting Goals:
 * Have everything ready for Sprint 2 Presentation
 * Figure all remaining requirements to finish for Sprint 3
 * Update Wiki page
+
+### 8. Tuesday March 10 (03/10/26)
+
+Goals:
+* Finish Sprint 2 presentation
+* Review requirements on Github after class
+
+Roles:
+* All members attended the Sprint 2 presentation and discussed what is expected in Sprint 3.
+
+Next Meeting Goals:
+* Continue individual progress
+* Finish all peer reviews
+* Update Wiki page
+
+### 9. Tuesday March 24 (03/24/26)
+
+Goals:
+* Discuss current individual progress
+* Discuss Assignments 5 and 6
+
+Roles:
+* All members discuss progress and future improvements before end of Sprint 3.
+
+Next Meeting Goals:
+* Have Nick's current PR reviewed and merged
+* Put out a PR for Elma's Go command
+* Update Wiki page
