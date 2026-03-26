@@ -134,6 +134,8 @@ Next Meeting Goals:
 Goals:
 * Discuss current individual progress
 * Discuss Assignments 5 and 6
+* review the syllabus guideline
+* any last minute improvements until the end of sprint 3
 
 Roles:
 * All members discuss progress and future improvements before end of Sprint 3 (virtually).
@@ -142,3 +144,18 @@ Next Meeting Goals:
 * Have Nick's current PR reviewed and merged
 * Put out a PR for Elma's Go command
 * Update Wiki page
+
+### 10. Thursday March 26 (03/26/26)
+
+Goals:
+* Discuss current individual progress
+* Review the project rubric
+* Discuss any last minute improvements for the end of sprint 3
+
+Roles:
+* All members collaborated in discussing the closing of Sprint 3, individual work, assignment 5 and 6, and final PR reviews.
+* Akrm set up pytest into the repo for all members to begin their unit tests.
+
+Next Meeting Goals:
+* Discuss any changes in Akrm's latest Book command PR
+* Discuss the unit tests
