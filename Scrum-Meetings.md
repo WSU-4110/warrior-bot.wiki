@@ -159,3 +159,4 @@ Roles:
 Next Meeting Goals:
 * Discuss any changes in Akrm's latest Book command PR
 * Discuss the unit tests
+* Review the project rubric fully and with the TA
