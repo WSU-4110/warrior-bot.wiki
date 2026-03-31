@@ -160,3 +160,17 @@ Next Meeting Goals:
 * Discuss any changes in Akrm's latest Book command PR
 * Discuss the unit tests
 * Review the project rubric fully and with the TA
+
+### 10. Tuesday March 31 (03/31/26)
+
+Goals:
+* Discuss current individual progress
+* Review the project rubric
+* Discuss any last minute improvements for the end of sprint 3
+
+Roles:
+* All members collaborated in discussing the closing of Sprint 3, individual work, assignment 6, and final PR reviews.
+
+Next Meeting Goals:
+* Discuss Assignment 6 unit tests
+* Review the project rubric fully and with the TA
