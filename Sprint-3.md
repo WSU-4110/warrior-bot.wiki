@@ -11,7 +11,7 @@
 
 - Akrm: Finish last steps for Book command (slight errors in booking rooms)
 - Nick: Continue building info from JSON file for Where command
-- Elma: Linux testing of all commands; Work on opening local email app when accessing instructor email in Where command
+- Elma: Linux testing of all commands; Work on opening local email app when accessing instructor email in Where command; Improve the Go command
 - Rylan: Personal computer testing of all commands; Where command format adjustments; Finish Help command
 - Natali: Create JSON file for Nick
 
