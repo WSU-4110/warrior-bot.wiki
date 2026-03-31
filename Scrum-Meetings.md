@@ -174,3 +174,5 @@ Roles:
 Next Meeting Goals:
 * Discuss Assignment 6 unit tests
 * Review the project rubric fully and with the TA
+* Complete ALL project components and have all final PRs listed by April 7th
+* Test all commands on different platforms after April 7th, the final week of the project
