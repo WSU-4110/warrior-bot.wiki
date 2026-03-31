@@ -161,7 +161,7 @@ Next Meeting Goals:
 * Discuss the unit tests
 * Review the project rubric fully and with the TA
 
-### 10. Tuesday March 31 (03/31/26)
+### 11. Tuesday March 31 (03/31/26)
 
 Goals:
 * Discuss current individual progress
