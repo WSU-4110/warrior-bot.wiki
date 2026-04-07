@@ -15,3 +15,17 @@
 - Natali: Create JSON file for Nick
 
 # Accomplished Features
+FR1
+FR5
+FR6
+FR10
+
+FR13
+FR14
+FR15
+
+NR1
+NR2
+NR3
+NR4
+
