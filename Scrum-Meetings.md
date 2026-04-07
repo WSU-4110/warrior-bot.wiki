@@ -20,7 +20,7 @@ Roles:
 Next Meeting Goals:
 * Discuss progress of individual work on project
 
-### 2. Tuesday February 17 (02/17/26)
+### 2. Tuesday February 17 (02/17/26) -- Sprint 1 Retrospective Meeting
 
 Goals (Before and After Class Presentation):
 * Discuss presentation goals, make sure all members are prepared
@@ -34,7 +34,7 @@ Next Meeting Goals:
 * Get started on Sprint 2
 * Begin discussions on pull requests and potential code reviews.
 
-### 3. Sunday February 22 (02/22/26)
+### 3. Sunday February 22 (02/22/26) -- Sprint 1 Retrospective Meeting
 
 Goals:
 * Discuss current pull requests and arrange code reviews
@@ -100,7 +100,7 @@ Next Meeting Goals:
 * Have all pull requests resolved and merged to master before end of Sprint 2
 * Prep for Sprint 2 Presentation
 
-### 7. Thursday March 5 (03/05/26)
+### 7. Thursday March 5 (03/05/26) -- (Sprint 2 Retrospective Meeting)
 
 Goals:
 * Discuss end of sprint 2
@@ -115,7 +115,7 @@ Next Meeting Goals:
 * Figure all remaining requirements to finish for Sprint 3
 * Update Wiki page
 
-### 8. Tuesday March 10 (03/10/26) -- (Sprint 2 Retrospective Meeting)
+### 8. Tuesday March 10 (03/10/26)
 
 Goals:
 * Finish Sprint 2 presentation
