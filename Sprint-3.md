@@ -15,19 +15,30 @@
 - Natali: Create JSON file for Nick
 
 # Accomplished Features
-FR1
-FR5
-FR6
-FR10: Where command returns locations of on campus restaurants
-FR13: Allows Querying data
-FR14: Title Screen proving that program is running
-FR15: Closing program screen proving program is dune running
+- FR1
+  - 
+- FR5
+  -
+- FR6
+  - 
+- FR10: Where command returns locations of on campus restaurants
+  - Akrm
+- FR13: Allows Querying data
+  - Nick (Where command)
+- FR14: Title Screen proving that program is running
+  - Rylan
+- FR15: Closing program screen proving program is dune running
+  - Rylan
 
-NR1: Run on all platforms
-NR2: Results in at average 15 seconds
-NR3: Run on users' device 
-- Tested on macOS and Windows (will test on Linux)
-NR4: Simple install in less than 5 clicks
+- NR1: Run on all platforms
+  - All
+- NR2: Results in at average 15 seconds
+  - All
+- NR3: Run on users' device 
+  - All
+  - Tested on macOS and Windows (will test on Linux)
+- NR4: Simple install in less than 5 clicks
+  - Akrm
 
 # Bug Management
 1. Go Command: Case Sensitive
