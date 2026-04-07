@@ -46,7 +46,7 @@
 - Fix: Implemented case-insensitive user input.
 2. Help Command: Doesn't work without '--'
 - The Help command originally only worked if the user pasted '--help'. 
-- Fix: 
+- Fix: Implemented a feature that allows users to simply type 'help' to access the Help command. Both '--help' and 'help' works.
 3. Book Command: Start and End time inputs are not restricted
 - 
 - Fix:
