@@ -20,7 +20,7 @@ Roles:
 Next Meeting Goals:
 * Discuss progress of individual work on project
 
-### 2. Tuesday February 17 (02/17/26) -- Sprint 1 Retrospective Meeting
+### 2. Tuesday February 17 (02/17/26)
 
 Goals (Before and After Class Presentation):
 * Discuss presentation goals, make sure all members are prepared
