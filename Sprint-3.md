@@ -14,4 +14,4 @@
 - Rylan: Personal computer testing of all commands; Where command format adjustments; Finish Help command
 - Natali: Create JSON file for Nick
 
-# Accomplishments
+# Accomplished Features
