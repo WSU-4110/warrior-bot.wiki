@@ -177,7 +177,7 @@ Next Meeting Goals:
 * Complete ALL project components and have all final PRs listed by April 7th
 * Test all commands on different platforms after April 7th, the final week of the project
 
-### 11. Tuesday April 7 (04/07/26)
+### 12. Tuesday April 7 (04/07/26)
 
 Goals:
 * Discuss final PRs to be reviewed
@@ -192,7 +192,7 @@ Next Meeting Goals:
 * Each member run through their commands for the final presentation
 * Double check that everything is running fine
 
-### 12. Thursday April 9 (04/09/26) (LAST SCRUM MEETING -- Sprint 3 Retrospective Meeting)
+### 13. Thursday April 9 (04/09/26) (LAST SCRUM MEETING -- Sprint 3 Retrospective Meeting)
 
 Goals:
 * Each member run through their commands for the final presentation
