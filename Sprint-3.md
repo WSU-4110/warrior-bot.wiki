@@ -18,14 +18,28 @@
 FR1
 FR5
 FR6
-FR10
+FR10: Where command returns locations of on campus restaurants
+FR13: Allows Querying data
+FR14: Title Screen proving that program is running
+FR15: Closing program screen proving program is dune running
 
-FR13
-FR14
-FR15
+NR1: Run on all platforms
+NR2: Results in at average 15 seconds
+NR3: Run on users' device 
+- Tested on macOS and Windows (will test on Linux)
+NR4: Simple install in less than 5 clicks
 
-NR1
-NR2
-NR3
-NR4
+# Bug Management
+1. Go Command: Case Sensitive
+- The Go command was originally case-sensitive. If the user did not correctly input the name of the resource, the command would send an error to the terminal. 
+- Fix: Implemented case-insensitive user input.
+2. Help Command: Doesn't work without '--'
+- The Help command originally only worked if the user pasted '--help'. 
+- Fix: 
+3. Book Command: Start and End time inputs are not restricted
+- 
+- Fix:
+4. Book Command: Doesn't let you 'stop' the command
+-
+- Fix:
 
