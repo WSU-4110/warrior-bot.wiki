@@ -115,7 +115,7 @@ Next Meeting Goals:
 * Figure all remaining requirements to finish for Sprint 3
 * Update Wiki page
 
-### 8. Tuesday March 10 (03/10/26)
+### 8. Tuesday March 10 (03/10/26) -- (Sprint 2 Retrospective Meeting)
 
 Goals:
 * Finish Sprint 2 presentation
@@ -176,3 +176,31 @@ Next Meeting Goals:
 * Review the project rubric fully and with the TA
 * Complete ALL project components and have all final PRs listed by April 7th
 * Test all commands on different platforms after April 7th, the final week of the project
+
+### 11. Tuesday April 7 (04/07/26)
+
+Goals:
+* Discuss final PRs to be reviewed
+* Double check all commands
+
+Roles:
+* All members collectively worked on finalizing the commands and updating the Github
+* 
+
+Next Meeting Goals:
+* Test individual commands on different platforms (macOS, Windows, Linux)
+* Each member run through their commands for the final presentation
+* Double check that everything is running fine
+
+### 12. Thursday April 9 (04/09/26) (LAST SCRUM MEETING -- Sprint 3 Retrospective Meeting)
+
+Goals:
+* Each member run through their commands for the final presentation
+* Double check that everything is running fine
+
+Roles:
+* Akrm: Book Command
+* Rylan: Help Command
+* Elma: Go Command
+* Nick: Where Command
+* Natali: Where Command
