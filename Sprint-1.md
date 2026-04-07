@@ -10,7 +10,7 @@
 - Elma: Worked on individual components for Lab assignments; Lead the Wiki page documentation; Work on Go command
 - Natali: Worked on individual components for Lab assignments
 
-# Accomplished features
+# Accomplished Features
 - Requirements
 - Repo set up
 - Simple Where command portion for a Sprint 1 demonstration
