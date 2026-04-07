@@ -10,7 +10,7 @@
 - Elma: Finished the Go command; Documented all Wiki-page information for the group
 - Natali: N/A
 
-# Accomplishments
+# Accomplished Features
 - FR2: Go command accesses academia in browser
   - Elma
 - FR3: Go command accesses library resources in browser
