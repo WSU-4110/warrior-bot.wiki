@@ -4,14 +4,11 @@
 - Assign roles to all members.
 
 # Roles
-- Akrm: Successfully set up all systems with the repo; Configured Repo on Github with all commands to be started; Work on Book command
-- Rylan: Worked on individual components for Lab assignments; Work on Book and Help commands
-- Nick: Worked on individual components for Lab assignments; Work on Where command
-- Elma: Worked on individual components for Lab assignments; Lead the Wiki page documentation; Work on Go command
+- Akrm: Successfully set up all systems with the repo; Configured the Github Repo with all commands to be started; Began the Book command
+- Rylan: Worked on individual components for Lab assignments
+- Nick: Worked on individual components for Lab assignments; Began the Where command
+- Elma: Worked on individual components for Lab assignments; Led the Wiki page documentation
 - Natali: Worked on individual components for Lab assignments
 
 # Accomplished Features
-- Requirements
-- Repo set up
-- Simple Where command portion for a Sprint 1 demonstration
-- Establish a Wiki page for scrum meeting and sprint documentation
+- N/A
