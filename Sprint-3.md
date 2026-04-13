@@ -10,13 +10,13 @@
 
 # Roles
 
-- Akrm: Finish the Book command (bug management, any additional features)
-- Nick: Continue building info from JSON file for Where command; Update flags
-- Elma: Linux testing of all commands; Work on opening local email app when accessing instructor email in Where command; Improve the Go command with better organization
-- Rylan: Windows testing of all commands; Where command format adjustments; Update Help command
-- Natali: Create JSON file for Nick; Restructure the Where command for better clarity
+- Akrm: Finished the Book command (bug management, any additional features)
+- Nick: Continued building info from JSON file for Where command; Updated flags
+- Elma: Linux testing of all commands; Worked on opening local email app when accessing instructor email in Where command; Improved the Go command with better organization
+- Rylan: Windows testing of all commands; Where command format adjustments; Updated the Help command
+- Natali: Created a JSON file for Nick; Restructured the Where command for better clarity
 
-- All: Worked on pull requests from other members, attend all meetings (lab and online), individual and group assignments
+- All: Worked on pull requests from other members, attended all meetings (lab and online), completed individual and group assignments
 
 # Accomplished Features
 - FR1: Help Command
