@@ -37,19 +37,20 @@ Next Meeting Goals:
 ### 3. Sunday February 22 (02/22/26) -- Sprint 1 Retrospective Meeting
 
 Goals:
+* Discuss what has been completed in Sprint 1 and goals for Sprint 2
 * Discuss current pull requests and arrange code reviews
 * All members explain current progress on individual components
 
 Roles:
-* Akrm: Begin Book Command; review Nick's PR on Where command
-* Rylan: Begin title screen
-* Elma: Continue Go command
+* Akrm: Continue the Book Command; review Nick's PR on Where command
+* Rylan: Begin the Title Screen
+* Elma: Begin the Go command
 * Nick: Continuing pull request fixes and portions of Where command
 * Natali: Absent
 
 Next Meeting Goals:
 * Discuss progress of individual work on project
-* Begin code reviews and individual testing on different platforms and systems
+* Begin code reviews on current PRs
 
 ### 4. Tuesday February 24 (02/24/26)
 
@@ -58,10 +59,10 @@ Goals:
 * Prepare pull requests
 
 Roles:
-* Akrm: Continue Book Command; Review Elma's Help command PR
-* Rylan: Continue the title screen
-* Elma: Continue Go command
-* Nick: Continue Where command; finish an animation for Where command queries
+* Akrm: Continue the Book Command; Review Elma's Go command PR
+* Rylan: Continue the Title Screen
+* Elma: Continue the Go command
+* Nick: Continue the Where command; finish a loading animation for Where command queries
 * Natali: Absent
 
 Next Meeting Goals:
@@ -74,9 +75,9 @@ Goals:
 * Figure out pull requests and code reviews
 
 Roles:
-* Akrm: Continue Book Command; Begin collaboration with Rylan for the Book command
+* Akrm: Continue the Book Command
 * Rylan: Begin Help command--waiting on rest of members to give feedback on their commands
-* Elma: Continuing Go command
+* Elma: Continuing the Go command
 * Nick: Continuing pull request fixes and portions of Where command; Begin a JSON file for Where command information
 * Natali: Absent
 
@@ -103,7 +104,8 @@ Next Meeting Goals:
 ### 7. Thursday March 5 (03/05/26) -- (Sprint 2 Retrospective Meeting)
 
 Goals:
-* Discuss end of sprint 2
+* Discuss end of Sprint 2
+* Discuss goals for Sprint 3
 * Review requirements on Github
 
 Roles:
@@ -112,7 +114,6 @@ Roles:
 Next Meeting Goals:
 * Have all pull requests resolved and merged to master before end of Sprint 2
 * Have everything ready for Sprint 2 Presentation
-* Figure all remaining requirements to finish for Sprint 3
 * Update Wiki page
 
 ### 8. Tuesday March 10 (03/10/26)
@@ -122,7 +123,8 @@ Goals:
 * Review requirements on Github after class
 
 Roles:
-* All members attended the Sprint 2 presentation and discussed what is expected in Sprint 3.
+* All members attended the Sprint 2 presentation.
+* Continued discussing Sprint 3 goals.
 
 Next Meeting Goals:
 * Continue individual progress
@@ -134,11 +136,10 @@ Next Meeting Goals:
 Goals:
 * Discuss current individual progress
 * Discuss Assignments 5 and 6
-* review the syllabus guideline
-* any last minute improvements until the end of sprint 3
+* Any last minute improvements until the end of sprint 3
 
 Roles:
-* All members discuss progress and future improvements before end of Sprint 3 (virtually).
+* All members discuss progress and future improvements before end of Sprint 3.
 
 Next Meeting Goals:
 * Have Nick's current PR reviewed and merged
@@ -159,21 +160,17 @@ Roles:
 Next Meeting Goals:
 * Discuss any changes in Akrm's latest Book command PR
 * Discuss the unit tests
-* Review the project rubric fully and with the TA
 
 ### 11. Tuesday March 31 (03/31/26)
 
 Goals:
 * Discuss current individual progress
-* Review the project rubric
-* Discuss any last minute improvements for the end of sprint 3
 
 Roles:
-* All members collaborated in discussing the closing of Sprint 3, individual work, assignment 6, and final PR reviews.
+* All members collaborated in discussing their progress.
 
 Next Meeting Goals:
 * Discuss Assignment 6 unit tests
-* Review the project rubric fully and with the TA
 * Complete ALL project components and have all final PRs listed by April 7th
 * Test all commands on different platforms after April 7th, the final week of the project
 
@@ -185,22 +182,29 @@ Goals:
 
 Roles:
 * All members collectively worked on finalizing the commands and updating the Github
-* 
 
 Next Meeting Goals:
 * Test individual commands on different platforms (macOS, Windows, Linux)
 * Each member run through their commands for the final presentation
 * Double check that everything is running fine
 
-### 13. Thursday April 9 (04/09/26) (LAST SCRUM MEETING -- Sprint 3 Retrospective Meeting)
+### 13. Saturday April 11 (04/11/26) (LAST SCRUM MEETING -- Sprint 3 Retrospective Meeting)
 
 Goals:
+* Discuss the end of Sprint 3 and what has been completed
 * Each member run through their commands for the final presentation
-* Double check that everything is running fine
+* Double check that everything is running well and no bugs are present
+* Test all commands
 
 Roles:
-* Akrm: Book Command
-* Rylan: Help Command
-* Elma: Go Command
-* Nick: Where Command
-* Natali: Where Command
+* All members successfully finished each command they worked on. They ran their commands to make sure everything is running and are ready for the final demo.
+* All commands are tested and compatible with macOS, Windows, and Linux.
+
+* Akrm: Book Command completion
+* Rylan: Help Command completion
+* Elma: Go Command & Where command completion
+* Nick: Where Command completion
+* Natali: Where Command completion
+
+Final Demo Goals:
+* All members attend the final demo well prepared.
