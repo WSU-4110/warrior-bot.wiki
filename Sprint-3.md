@@ -16,6 +16,8 @@
 - Rylan: Windows testing of all commands; Where command format adjustments; Update Help command
 - Natali: Create JSON file for Nick; Restructure the Where command for better clarity
 
+- All: Worked on pull requests from other members, attend all meetings (lab and online), individual and group assignments
+
 # Accomplished Features
 - FR1: Help Command
   - Rylan, Akrm
