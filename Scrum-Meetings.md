@@ -202,7 +202,7 @@ Roles:
 
 * Akrm: Book Command completion
 * Rylan: Help Command completion
-* Elma: Go Command & Where command completion
+* Elma: Go Command & Where Command completion
 * Nick: Where Command completion
 * Natali: Where Command completion
 
