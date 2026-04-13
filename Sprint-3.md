@@ -43,7 +43,7 @@
   - All commands run on macOS, Windows, and Linux machines.
 - NR4: Simple install in less than 5 clicks
   - Akrm
-  - EXTRA: Implemented the CLI tool as a Python library!
+  - EXTRA: Implemented warrior-bot as a Python library!
 
 # Bug Management
 1. Go Command: Case Sensitive
