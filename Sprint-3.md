@@ -15,12 +15,12 @@
 - Natali: Create JSON file for Nick
 
 # Accomplished Features
-- FR1
-  - 
-- FR5
-  -
-- FR6
-  - 
+- FR1: Help Command
+  - Rylan, Akrm
+- FR5: Where command returns address of buidlings
+  - Nick, Natali
+- FR6: Where command returns Instructor offices
+  - Nick
 - FR10: Where command returns locations of on campus restaurants
   - Akrm
 - FR13: Allows Querying data
@@ -42,15 +42,21 @@
 
 # Bug Management
 1. Go Command: Case Sensitive
-- The Go command was originally case-sensitive. If the user did not correctly input the name of the resource, the command would send an error to the terminal. 
 - Fix: Implemented case-insensitive user input.
+- Managed by: Elma
 2. Help Command: Doesn't work without '--'
-- The Help command originally only worked if the user pasted '--help'. 
 - Fix: Implemented a feature that allows users to simply type 'help' to access the Help command. Both '--help' and 'help' works.
+-  Managed by: Rylan
 3. Book Command: Start and End time inputs are not restricted
-- 
-- Fix:
+- Fix: Restricted the Start and End time inputs.
+- Managed by: Akrm
 4. Book Command: Doesn't let you 'stop' the command
--
-- Fix:
+- Fix: Implemented a Ctrl+C message displayed to the user to allow them to stop the command.
+- Managed by: Akrm
+5. Book Command: Times out on room selection
+- Fix: Adjusted timeout and patched the issue on Linux.
+- Managed by: Akrm
+6. Where Command: Incorrect flags
+- Fix: Implemented the correct flags (although functional, this may cause confusion to users)
+- Managed by: Nick
 
