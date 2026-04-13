@@ -1,18 +1,20 @@
 # Goals
 - Finish Where and Book commands
+  - Book command:
+    - Fix current bugs with timeouts, room selection, etc.
   - Where command:
-    - JSON File
+    - JSON file for building information
     - Opening local email application when clicking on instructor email to send an email
 - Implement loading animation for all commands except for Go
 - Test on different platforms (Windows, macOS, Linux)
 
 # Roles
 
-- Akrm: Finish last steps for Book command (slight errors in booking rooms)
-- Nick: Continue building info from JSON file for Where command
-- Elma: Linux testing of all commands; Work on opening local email app when accessing instructor email in Where command; Improve the Go command
-- Rylan: Personal computer testing of all commands; Where command format adjustments; Finish Help command
-- Natali: Create JSON file for Nick
+- Akrm: Finish the Book command (bug management, any additional features)
+- Nick: Continue building info from JSON file for Where command; Update flags
+- Elma: Linux testing of all commands; Work on opening local email app when accessing instructor email in Where command; Improve the Go command with better organization
+- Rylan: Windows testing of all commands; Where command format adjustments; Update Help command
+- Natali: Create JSON file for Nick; Restructure the Where command for better clarity
 
 # Accomplished Features
 - FR1: Help Command
@@ -36,9 +38,10 @@
   - All
 - NR3: Run on users' device 
   - All
-  - Tested on macOS and Windows (will test on Linux)
+  - All commands run on macOS, Windows, and Linux machines.
 - NR4: Simple install in less than 5 clicks
   - Akrm
+  - EXTRA: Implemented the CLI tool as a Python library!
 
 # Bug Management
 1. Go Command: Case Sensitive
